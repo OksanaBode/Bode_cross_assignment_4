@@ -1,6 +1,6 @@
 ## Demo
 
-![Demo](./assets/demo_hw7.gif)
+![Demo](./assets/images/demo_hw7.gif)
 
 ## Проєктування навігаційної структури
 
